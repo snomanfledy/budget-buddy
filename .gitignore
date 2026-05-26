@@ -1,0 +1,4 @@
+backend/venv/
+backend/budget.db
+frontend/node_modules/
+.env
